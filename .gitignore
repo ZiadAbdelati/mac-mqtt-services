@@ -1,0 +1,5 @@
+# Runtime/secret files that must never be committed
+config.json
+.venv/
+__pycache__/
+*.pyc

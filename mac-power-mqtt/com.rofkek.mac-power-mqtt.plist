@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.rofkek.mac-power-mqtt</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/chaotic/Library/Application Support/com.rofkek.rack-screen-mqtt/.venv/bin/python3</string>
+		<string>/Users/chaotic/Library/Application Support/com.rofkek.mac-power-mqtt/mac_power_mqtt.py</string>
+		<string>--config</string>
+		<string>/Users/chaotic/Library/Application Support/com.rofkek.mac-power-mqtt/config.json</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>ThrottleInterval</key>
+	<integer>10</integer>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>StandardOutPath</key>
+	<string>/Users/chaotic/Library/Logs/com.rofkek.mac-power-mqtt/com.rofkek.mac-power-mqtt.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/chaotic/Library/Logs/com.rofkek.mac-power-mqtt/com.rofkek.mac-power-mqtt.err.log</string>
+</dict>
+</plist>

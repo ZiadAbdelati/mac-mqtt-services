@@ -1,0 +1,14 @@
+{
+  "broker": {
+    "host": "192.168.1.100",
+    "port": 1883,
+    "username": "your_mqtt_user",
+    "password": "your_mqtt_password",
+    "tls": false,
+    "ca_path": ""
+  },
+  "ddc": {
+    "path": "/usr/local/bin/ddcctl"
+  },
+  "poll_seconds": 60
+}

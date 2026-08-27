@@ -1,0 +1,7 @@
+# Install as /etc/sudoers.d/mac-power-mqtt (replace USERNAME with your
+# macOS username), then run: sudo chown root:wheel /etc/sudoers.d/mac-power-mqtt
+#     sudo chmod 440 /etc/sudoers.d/mac-power-mqtt
+#
+# This grants passwordless /sbin/shutdown ONLY, scoped to the single user the
+# power-control LaunchAgent runs as. Nothing else is granted.
+USERNAME ALL=(root) NOPASSWD: /sbin/shutdown
